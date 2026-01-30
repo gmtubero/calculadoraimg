@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora IMC Estilo iOS",
+  "description": "Una hermosa calculadora de IMC con estilo iOS, retroalimentación en tiempo real, medidor visual y recomendaciones de salud personalizadas.",
+  "requestFramePermissions": []
+}
